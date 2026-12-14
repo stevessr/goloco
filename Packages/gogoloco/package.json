@@ -2,7 +2,7 @@
   "name": "gogoloco",
   "displayName": "GoGoLoco",
   "version": "1.8.6-beta.1",
-  "unity": "2022.3",
+  "unity": "6000.0",
   "description": "Locomotion system & more",
   "gitDependencies": {},
   "vpmDependencies": {
